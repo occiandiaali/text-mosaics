@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>text-mosaic</title>
+  </head>
+  <body>
+    <h1>Text → Pixel Art Generator</h1>
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <div class="sliders">
+      <label
+        >Red <input type="range" id="red" min="0" max="255" value="255"
+      /></label>
+      <label
+        >Green <input type="range" id="green" min="0" max="255" value="255"
+      /></label>
+      <label
+        >Blue <input type="range" id="blue" min="0" max="255" value="255"
+      /></label>
+      <label
+        >Alpha <input type="range" id="alpha" min="0" max="255" value="255"
+      /></label>
+    </div>
+
+    <label
+      >Image Size:
+      <select id="sizeSelect">
+        <option value="64">64x64</option>
+        <option value="128">128x128</option>
+        <option value="256" selected>256x256</option>
+      </select>
+    </label>
+    <label
+      >Pattern Mode:
+      <select id="patternSelect">
+        <option value="default" selected>Vowel/Consonant</option>
+        <option value="radial">Radial Symmetry</option>
+        <option value="diagonal">Diagonal Stripes</option>
+        <option value="spiral">Spiral Fill</option>
+      </select>
+    </label>
+    <div style="margin-top: 1rem">
+      <button id="randomBtn">Randomize Palette</button>
+      <button id="resetBtn">Reset</button>
+      <button id="downloadBtn">Download Image</button>
+      <button id="renderBtn">Render Main Canvas</button>
+    </div>
+
+    <!-- <div id="app"></div> -->
+    <canvas id="canvas" width="256" height="256"></canvas>
+    <canvas
+      id="previewCanvas"
+      width="64"
+      height="64"
+      style="margin-left: 1rem; border: 1px solid gray"
+    ></canvas>
+
+    <div style="margin-top: 1rem">
+      <button id="downloadBtn">Download Image</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
