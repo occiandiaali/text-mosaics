@@ -341,6 +341,7 @@
 // });
 
 //=======================================
+import "./style.css";
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 const previewCanvas = document.getElementById("previewCanvas");
@@ -585,7 +586,7 @@ document.getElementById("resetBtn").addEventListener("click", () => {
 
 document.getElementById("downloadBtn").addEventListener("click", () => {
   const link = document.createElement("a");
-  link.download = "text-pixels.png";
+  link.download = "mosaic.png";
   link.href = canvas.toDataURL();
   link.click();
 });
