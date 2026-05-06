@@ -55,8 +55,28 @@ body {
   display: flex;
   flex-direction: column;
   margin: 8px;
+  min-width: 300px;
+  height: 96vh;
+
   font-family: Arial, Helvetica, sans-serif;
   place-items: center;
+  /*
+* Created with https://www.css-gradient.com
+* Gradient link: https://www.css-gradient.com/?c1=010101&c2=d19ffc&gt=l&gd=dtt
+*/
+  background: #010101;
+  background: linear-gradient(0deg, #010101, #d19ffc);
+  background-attachment: fixed;
+}
+.headerDiv {
+  display: flex;
+}
+.headerDiv img {
+  padding-top: 25px;
+}
+label {
+  color: white;
+  font-size: small;
 }
 
 button {
@@ -68,7 +88,7 @@ button:hover {
 }
 
 #downloadBtn {
-  background-color: rgb(94, 86, 86);
+  background-color: rgb(85, 74, 74);
   color: white;
   border: none;
 }
@@ -80,7 +100,7 @@ button:hover {
 }
 
 #renderBtn {
-  background-color: rgb(141, 83, 7);
+  background-color: rgb(192, 112, 8);
   color: white;
   border: none;
 }
@@ -99,7 +119,10 @@ h2 {
 }
 
 h1 {
-  font-size: 56px;
+  /* font-size: 56px; */
+  font-size: 50px;
+  /* letter-spacing: -1.68px;
+  margin: 32px 0; */
   letter-spacing: -1.68px;
   margin: 32px 0;
   @media (max-width: 1024px) {
@@ -117,7 +140,7 @@ h2 {
   }
 }
 #inputText {
-  margin: 10% auto;
+  margin: 13px auto;
 }
 /* Sliders */
 #red {
@@ -139,15 +162,64 @@ h2 {
   margin: 4px;
 }
 
+/* .canvasDiv {
+  display: flex;
+  justify-content: space-around;
+}
+
 #canvas {
   margin: 6px;
+  display: none;
 }
 #previewCanvas {
+  position: absolute;
+  right: auto;
   margin-top: 4px;
+  display: none;
+} */
+.canvas-container {
+  position: relative;
+  display: inline-block;
+  margin: 6px;
+}
+
+#canvas {
+  border: 1px solid gray;
+  background: white;
+  display: none;
+}
+
+#previewCanvas {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  border: 3px solid rgb(252, 227, 6);
+  background: white;
+  display: none;
 }
 
 p {
   margin: 0;
+}
+
+footer {
+  position: fixed;
+  bottom: 2%;
+  left: 35%;
+  color: #8592f0;
+  font-size: small;
+}
+
+@media (max-width: 600px) {
+  .headerDiv img {
+    padding-top: 10px;
+  }
+  #inputText {
+    margin: 10% auto;
+  }
+  footer {
+    left: 0;
+  }
 }
 
 code,
